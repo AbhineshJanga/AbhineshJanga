@@ -1,16 +1,39 @@
-## Hi there 👋
+# Hi 👋, I'm Abhinesh Janga
 
-<!--
-**AbhineshJanga/AbhineshJanga** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 B.Tech Student | Aspiring Full Stack Developer | Software Engineering Enthusiast  
+💻 Passionate about building scalable and real-world applications  
+🚀 Focused on becoming industry-ready  
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🌱 Currently Learning
+- Advanced JavaScript  
+- Backend Development  
+- Software Engineering Principles  
+- Node.js  
+- REST APIs  
+- Data Structures & Problem Solving  
+
+---
+
+## 👨‍💻 What I'm Working On
+- Developing responsive web applications  
+- Applying software engineering concepts like clean code and modular design  
+- Building strong fundamentals for full stack development  
+- Creating projects for my developer portfolio  
+
+---
+
+## 🛠 Tech Stack
+**Frontend:**  
+HTML | CSS | JavaScript  
+
+**Tools:**  
+Git | GitHub | VS Code | Figma  
+
+*(Expanding my stack step-by-step...)*
+
+---
+
+## 📫 How to Reach Me
+📧 Email: abhinesh.janga007@gmail.com  
