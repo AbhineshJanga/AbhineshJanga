@@ -38,5 +38,4 @@ Git | GitHub | VS Code | Figma
 
 ---
 
-## 📫 Reach Me
-📧 Email: abhinesh.janga007@gmail.com  
+
